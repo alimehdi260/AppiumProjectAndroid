@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="FullSuite" verbose="1" parallel="false">
+    <test name="Complete Test Flow">
+        <classes>
+            <class name="TestCases.PreReq"/>
+            <class name="CommonTestCases.ForgotPasswordTest"/>
+            <class name="CommonTestCases.LoginTest"/>
+            <class name="TestCases.WalkThroughTest"/>
+            <class name="CommonTestCases.CheckInTest"/>
+            <class name="CommonTestCases.DestinationReportTest"/>
+            <class name="CommonTestCases.EventsTest"/>
+            <class name="CommonTestCases.EmergencyTest"/>
+        </classes>
+    </test>
+</suite>
